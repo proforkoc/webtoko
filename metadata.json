@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix KonterPOS - POS \u0026 Manajemen Usaha Konter Handphone",
+  "description": "Toko Sumber Sewu: Sistem POS & Manajemen Toko Material Bangunan & Pupuk Terintegrasi. Penjualan Semen, Besi, Cat, Pasir, Pipa, Pupuk Pertanian, Obat Hama, Manajemen Armada Pengiriman, Laporan Laba Rugi, dan Cetak Struk Thermal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
